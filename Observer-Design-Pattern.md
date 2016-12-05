@@ -4,7 +4,7 @@ Define a one-to-many dependency between objects so that when one object changes 
 
 ![](https://raw.githubusercontent.com/mariadinh/Education/master/CSharp_Observer_Pattern/observer.gif)
 ===========================================================
-The classes and objects participating in this pattern are:
+## The classes and objects participating in this pattern are:
 
 ### Subject  
 Knows its observers. Any number of Observer objects may observe a subject
